@@ -1,0 +1,6 @@
+{
+  "name": "Nivara — Satara",
+  "description": "A private digital walkthrough for Nivara, a boutique 9-residence development of 3 BHK and 4 BHK homes in Satara, Maharashtra by Sagar Prabhale, Builders & Developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
